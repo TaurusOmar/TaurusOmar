@@ -5,11 +5,6 @@ Soy Omar Salazar, Hacker actualmente trabajo como Independent CyberSecurity Rese
 🥑 Aquí podrás encontrar algunos proyectos y notas de interés. ¡Bienvenid@! 🥑
 
 
-## GitHub Stats
-
-<p>
-  <img src="https://github-profile-trophy.vercel.app/?username=TaurusOmar&theme=onedark&no-frame=true&column=7" />
-</p>
 
 
 ## HackTheBox CTF Stats
